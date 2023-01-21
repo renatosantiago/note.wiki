@@ -31,11 +31,11 @@ you need a token to authenticate in the application, when we start the applicati
 
 # Save Note
 
-> method: POST
+> **method:** POST
 
-> url: localhost:8080/note/save
+> **url:** localhost:8080/note/save
 
-> body
+> **body**
 `{`
     `"description": "test saving a simple note",`
     `"userId": 1`
@@ -45,16 +45,16 @@ you need a token to authenticate in the application, when we start the applicati
 
 # List Notes
 
-> method: GET
+> **method:** GET
 
-> url: localhost:8080/note/list/1
+> **url:** localhost:8080/note/list/1
 
 <img width="1018" alt="Captura de Tela 2023-01-20 às 23 03 06" src="https://user-images.githubusercontent.com/3075542/213837668-d0cf5d64-e19c-45c8-8f35-26f33c639ee4.png">
 
 # Delete note
 
-> method: DELETE
+> **method:** DELETE
 
-> url: localhost:8080/note/delete/1
+> **url:** localhost:8080/note/delete/1
 
 <img width="1014" alt="Captura de Tela 2023-01-20 às 23 07 01" src="https://user-images.githubusercontent.com/3075542/213838161-2c401793-2e18-4907-a5a1-dd1233f06058.png">
