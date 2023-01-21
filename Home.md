@@ -5,19 +5,25 @@ The api uses an in-memory h2 database.
 # Access Token
 you need a token to authenticate in the application, when we start the application a default user is generated with the following credentials which we will use to get the token.
 
-> username: alex@gmail.com 
+> **username:** alex@gmail.com 
 
-> password: 123456
+> **password:** 123456
 
 ### Using the postman, follow the steps below as shown in the pictures to get the token
+
+
 
 > set the api client credentials
 
 <img width="1017" alt="Captura de Tela 2023-01-20 às 21 59 02" src="https://user-images.githubusercontent.com/3075542/213834898-dbe3feb7-dc2b-4c25-8ab0-d6e504b28646.png">
 
+
+
 > set the user credentials
 
 <img width="1018" alt="Captura de Tela 2023-01-20 às 21 59 52" src="https://user-images.githubusercontent.com/3075542/213835239-11c0066f-ed15-433a-b512-d6ccd6b6398f.png">
+
+
 
 > send the request to generate the token
 
@@ -30,11 +36,10 @@ you need a token to authenticate in the application, when we start the applicati
 > url: localhost:8080/note/save
 
 > body
-
-{
-    "description": "test saving a simple note",
-    "userId": 1
-}
+`{`
+    `"description": "test saving a simple note",`
+    `"userId": 1`
+`}`
 
 <img width="1010" alt="Captura de Tela 2023-01-20 às 23 00 12" src="https://user-images.githubusercontent.com/3075542/213836705-a12bda33-ef6b-4414-b8d9-e4131df30a4e.png">
 
