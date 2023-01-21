@@ -4,7 +4,9 @@ The api uses an in-memory h2 database.
 
 # Access Token
 you need a token to authenticate in the application, when we start the application a default user is generated with the following credentials which we will use to get the token.
-> username: alex@gmail.com
+
+> username: alex@gmail.com 
+
 > password: 123456
 
 ### Using the postman, follow the steps below as shown in the pictures to get the token
