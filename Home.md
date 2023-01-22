@@ -12,6 +12,8 @@ you need a token to authenticate in the application, when we start the applicati
 ### Using the postman, follow the steps below as shown in the pictures to get the token
 
 
+***
+
 
 > set the api client credentials
 
